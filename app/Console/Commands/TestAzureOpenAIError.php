@@ -23,10 +23,10 @@ class SalutationAgent extends Agent
     protected function provider(): AIProviderInterface
     {
         return new AzureOpenAI(
-            key: config('azure-open-ai.api_key'),
-            endpoint: config('azure-open-ai.endpoint'),
-            model: config('azure-open-ai.model'),
-            version: config('azure-open-ai.version'),
+            key: 'azure-open-ai.api_key',
+            endpoint: 'azure-open-ai.endpoint',
+            model: 'azure-open-ai.model',
+            version: 'azure-open-ai.version',
         );
     }
 
